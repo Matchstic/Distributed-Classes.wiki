@@ -20,7 +20,7 @@ To setup a connection between a client and server process, please follow the doc
 - [Local Machine only](https://github.com/Matchstic/Distributed-Classes/wiki/API:-Init:-Local-Machine)
 - [Inter-Machine](https://github.com/Matchstic/Distributed-Classes/wiki/API:-Init:-Inter-Machine)
 
-### Options
+### Optional
 
 Some optional aspects of the API can be enabled, which are a global error handler to avoid the need to add error handling code to each remote method call, along with security provided by a delegate object. 
 
