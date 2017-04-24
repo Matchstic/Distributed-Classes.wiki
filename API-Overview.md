@@ -10,7 +10,7 @@ Within the source files of the system, the headers for this can all be found in 
 
 It is recommended to add:
 
-```#import <DistributedClass.h>```
+```#import <DistributedClasses.h>```
 
 to your prefix header file (```.pch```), though as long as this header is accessible in any file that utilises a remote class, you should be fine.
 
