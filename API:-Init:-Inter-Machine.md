@@ -53,6 +53,6 @@ Where:
 ```auth``` is either nil, or an object that responds to ```DCNSConnectionDelegate``` to provide your own security.    
 ```error``` will contain information about errors setting up the library, if any.  
 ```serviceName``` is a unique name the server process makes classes available on.    
-```portNumber``` is the port number the server process will listen on for connections. You may pass 0 here to assign any available port number.
+```portNumber``` is the port number the server process will listen on for connections. You may pass ```0``` here to assign any available port number.
 
 See [API: Options: Security](https://github.com/Matchstic/Distributed-Classes/wiki/API:-Options:-Security) for more information regarding security, such as how to provide your own.
