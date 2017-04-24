@@ -1,6 +1,8 @@
 When connecting between processes on only the local machine, mach ports will be used under-the-hood. As a result, this API is only made available for macOS currently, as sandboxing prevents this for iOS and tvOS. Of course, if you have a jailbroken device, it is possible to utilise it on these OSes.
 
-To initialise the library in the **client process**, call:
+### Client
+
+To initialise the library in the client process, call:
 
 ```
 NSError *error;
@@ -13,7 +15,9 @@ Where:
 ```error``` will contain information about errors setting up the library, if any.  
 ```serviceName``` is a unique name the server process makes classes available on.  
 
-In the **server process**, call:
+### Server
+
+In the server process, call:
 
 ```
 NSError *error;
